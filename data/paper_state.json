@@ -1,6 +1,6 @@
 {
   "cash": 791306.31,
-  "last_date": "2026-12-07",
+  "last_date": "2026-12-08",
   "owner": "DESKTOP-E5L1M99",
   "positions": {
     "2313": {
@@ -11,7 +11,7 @@
       "entry_fee": 81.0,
       "entry_reason": "收盤 222.50 站上 60 日均線 213.40；收盤站上 20 日均線 179.95；突破前 20 日高點 215.50；近 20 日均量 33850 張，流動性足夠",
       "peak_close": 235.5,
-      "bars_held": 3,
+      "bars_held": 4,
       "entry_atr": 0.0
     }
   },
