@@ -74,3 +74,4 @@
 {"ran_at": "2026-12-09T18:17:07", "trade_date": "2026-12-09", "universe": 54, "with_bars": 54, "ready": 54, "short": 0, "status": "ok", "entry_signals": 0, "fills": 0, "orders": 1, "holdings": 1, "equity": 877964.31, "cash": 791306.31}
 {"ran_at": "2026-12-11T18:47:40", "trade_date": "2026-12-11", "universe": 54, "with_bars": 54, "ready": 54, "short": 0, "status": "ok", "entry_signals": 0, "fills": 0, "orders": 0, "holdings": 0, "equity": 879756.43, "cash": 879756.43}
 {"ran_at": "2026-12-14T15:12:45", "trade_date": "2026-12-11", "universe": 54, "with_bars": 54, "ready": 54, "short": 0, "status": "already_ran"}
+{"ran_at": "2026-12-14T17:43:12", "trade_date": "2026-12-14", "universe": 54, "with_bars": 54, "ready": 54, "short": 0, "status": "ok", "entry_signals": 0, "fills": 0, "orders": 0, "holdings": 0, "equity": 879756.43, "cash": 879756.43}
